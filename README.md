@@ -5,16 +5,16 @@
 ## Install
 
 ```bash
-git clone https://github.com/<your-username>/JokerToolkit.git
-cd JokerToolkit
-chmod +x jokertoolkit.sh
-./jokertoolkit.sh
+git clone https://github.com/thecyberjokers/ToolKit.git
+cd ToolKit
+chmod +x main.sh
+./main.sh
 ```
 
 ## Usage
 
 ```bash
-./jokertoolkit.sh                      # interactive menu
+./main.sh                      # interactive menu
 ./jokertoolkit.sh --help               # list of tools
 ./jokertoolkit.sh sysinfo
 ./jokertoolkit.sh bigfiles /var/log
