@@ -15,12 +15,12 @@ chmod +x main.sh
 
 ```bash
 ./main.sh                      # interactive menu
-./jokertoolkit.sh --help               # list of tools
-./jokertoolkit.sh sysinfo
-./jokertoolkit.sh bigfiles /var/log
-./jokertoolkit.sh password 24
-./jokertoolkit.sh hash file.iso
-./jokertoolkit.sh backup ~/Documents   # saved in the current folder
+./main.sh --help               # list of tools
+./main.sh sysinfo
+./main.sh bigfiles /var/log
+./main.sh password 24
+./main.sh hash file.iso
+./main.sh backup ~/Documents   # saved in the current folder
 ```
 
 ## Tools
